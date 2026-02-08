@@ -1,0 +1,30 @@
+# virtual environment
+venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# model weights (too large for git)
+data/*.ckpt
+data/*.pt
+data/*.bin
+data/*.safetensors
+
+# tokenizer files (download via CLIPTokenizer.from_pretrained instead)
+data/vocab.json
+data/merges.txt
+
+# generated outputs
+output/
+
+# test images from debugging
+test_*.png
+vae_latent_space_explained.png
+visualize_vae_latent_space.py
+
+# jupyter
+.ipynb_checkpoints/
+
+# os files
+.DS_Store
